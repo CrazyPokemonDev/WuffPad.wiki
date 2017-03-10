@@ -12,6 +12,9 @@ Owner: Username of the translator (can be empty)
 
 ###Example:
 Name: Deutsch Amnesia
+
 Base: Deutsch
+
 Variant: Amnesia
+
 Owner: @Olfi01
