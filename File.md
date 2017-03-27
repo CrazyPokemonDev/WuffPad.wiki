@@ -1,4 +1,4 @@
-##File commands
+## File commands
 A list of all file commands.
 
 [Open](https://github.com/Olfi01/WuffPad/wiki/File#open)
@@ -11,22 +11,22 @@ A list of all file commands.
 [Upload](https://github.com/Olfi01/WuffPad/wiki/File#upload)
 
 ***
-###Open
+### Open
 Opens a file. Has to be formatted correctly. Get existing files by sending /getlang to @werewolfbot.
 
 ***
-###New
+### New
 Creates a new file, either from the default english file or from scratch.
 Requires you to put in [Language Properties](https://github.com/Olfi01/WuffPad/wiki/Language Properties)
 
 ***
-###Close
+### Close
 Closes the current file.
 
 ***
-###Save
+### Save
 Saves the current file.
 
 ***
-###Upload
+### Upload
 Uploads the file to the translation group. Will be uploaded to the bot soon (probably).
