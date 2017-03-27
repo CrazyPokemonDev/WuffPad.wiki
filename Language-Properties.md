@@ -1,4 +1,4 @@
-##Language Properties
+## Language Properties
 Required for every file.
 
 Name: Name of the language. That's what users will see later on.
@@ -10,7 +10,7 @@ Variant: Unique name of the variant
 Owner: Username of the translator (can be empty)
 
 
-###Example:
+### Example:
 Name: Deutsch Amnesia
 
 Base: Deutsch
