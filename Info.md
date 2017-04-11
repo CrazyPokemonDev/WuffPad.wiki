@@ -18,7 +18,7 @@ Shows the list of [langfiles under development](https://github.com/Olfi01/WuffPa
 
 ***
 ### Wiki
-Opens the wiki page
+Opens [the wiki home page](https://github.com/Olfi01/WuffPad/wiki/Home)
 
 ***
 ### Bug Report and Feedback
