@@ -17,4 +17,4 @@ Base: Deutsch
 
 Variant: Amnesia
 
-Owner: @Olfi01
+Owner: Olfi01
