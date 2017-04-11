@@ -3,9 +3,10 @@ A list of all file commands.
 
 [Open](https://github.com/Olfi01/WuffPad/wiki/File#open)
 
+[New](https://github.com/Olfi01/WuffPad/wiki/File#new)
+
 [Close](https://github.com/Olfi01/WuffPad/wiki/File#close)
 
-[New](https://github.com/Olfi01/WuffPad/wiki/File#new)
 
 [Save](https://github.com/Olfi01/WuffPad/wiki/File#save)
 
