@@ -4,6 +4,7 @@ You can check how WuffPad works here.
 ## Instructions
 You find full instructions for the program on the [Instructions page](https://github.com/Olfi01/WuffPad/wiki/Instructions)
 
+***
 ## Menu Bar
 * [File](https://github.com/Olfi01/WuffPad/wiki/File)
   * [Open](https://github.com/Olfi01/WuffPad/wiki/File#open)
