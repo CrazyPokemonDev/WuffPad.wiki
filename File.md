@@ -17,7 +17,7 @@ Opens a file. Has to be formatted correctly. Get existing files by sending /getl
 ***
 ### New
 Creates a new file, either from the default english file or from scratch.
-Requires you to put in [Language Properties](https://github.com/Olfi01/WuffPad/wiki/Language Properties)
+Requires you to put in [Language Properties](https://github.com/Olfi01/WuffPad/wiki/Language-Properties)
 
 ***
 ### Close
