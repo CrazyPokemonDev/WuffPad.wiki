@@ -13,7 +13,7 @@ You can check how WuffPad works here.
   * [Find](https://github.com/Olfi01/WuffPad/wiki/Edit#find)
 
 *  [Info](https://github.com/Olfi01/WuffPad/wiki/Info)
-  * [#closedlist](https://github.com/Olfi01/WuffPad/wiki/Info#closedlist)
-  * [#underdev](https://github.com/Olfi01/WuffPad/wiki/Info#underdev)
+  * [closedlist](https://github.com/Olfi01/WuffPad/wiki/Info#closedlist)
+  * [underdev](https://github.com/Olfi01/WuffPad/wiki/Info#underdev)
   * [Wiki](https://github.com/Olfi01/WuffPad/wiki/Info#wiki)
   * [Bug Report and Feedback](https://github.com/Olfi01/WuffPad/wiki/Info#bug-report-and-feedback)
