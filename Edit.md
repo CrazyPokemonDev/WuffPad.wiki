@@ -5,4 +5,4 @@ A list of all edit commands
 
 ***
 ### Language properties
-Sets the [Language Properties](https://github.com/Olfi01/WuffPad/wiki/Language Properties)
+Sets the [Language Properties](https://github.com/Olfi01/WuffPad/wiki/Language-Properties)
