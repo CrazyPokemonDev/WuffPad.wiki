@@ -5,6 +5,7 @@ A list of all file commands.
 
 [Close](https://github.com/Olfi01/WuffPad/wiki/File#close)
 
+[New](https://github.com/Olfi01/WuffPad/wiki/File#new)
 
 [Save](https://github.com/Olfi01/WuffPad/wiki/File#save)
 
