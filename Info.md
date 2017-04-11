@@ -6,6 +6,8 @@ A list of all info commands
 [#underdev](https://github.com/Olfi01/WuffPad/wiki/Info#underdev)
 
 [Wiki](https://github.com/Olfi01/WuffPad/wiki/Info#wiki)
+
+[Bug Report and Feedback](https://github.com/Olfi01/WuffPad/wiki/Info#bug-report-and-feedback)
 ***
 ### \#closedlist
 Shows the list of [closed langfiles](https://github.com/Olfi01/WuffPad/wiki/Closed langfiles)
@@ -17,3 +19,7 @@ Shows the list of [langfiles under development](https://github.com/Olfi01/WuffPa
 ***
 ### Wiki
 Opens the wiki page
+
+***
+### Bug Report and Feedback
+Send a feedback or bug report of the program to the developer. I am thankful for every feedback!
